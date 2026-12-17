@@ -1,0 +1,51 @@
+# Biz.in Wiki
+
+Welcome to the Biz.in community wiki. This space is dedicated to player-facing documentation, modding guides, API references, and community support.
+
+## 📖 Table of Contents
+
+- [Getting Started](getting-started.md)
+- [Game Basics](game-basics.md)
+- [Modding & API](modding-api.md)
+- [FAQ](faq.md)
+- [Reporting Issues](issues.md)
+
+## 🎮 Getting Started
+
+Biz.in is a single-player, real-time business and corporate management simulation game. Here's how to get started:
+
+- **Format:** 100% GUI-based dashboards, tables, charts, reports, and management screens
+- **Mode:** Single-player, real-time with pause and adjustable speed
+- **Platform:** PC (keyboard and mouse)
+- **Starting choices:** Pick an industry and a country
+- **Structure:** Open-ended sandbox with milestones, quests, and daily quests
+
+## 📋 Game Basics
+
+- Manage your business finances
+- Build and grow your enterprise from the ground up
+- Choose from various industries and countries
+- Progress through milestones and quests
+- Adjust game speed to your preferred pace
+
+## 🛠️ Modding & API
+
+*Documentation for modders and developers will be added here.*
+
+## ❓ FAQ
+
+*Frequently asked questions will be added here.*
+
+## 🐛 Reporting Issues
+
+- Use the [Issues](https://github.com/reynardalvn/biz-in/issues) page for bug reports
+- Use [Discussions](https://github.com/reynardalvn/biz-in/discussions) for general questions and community chat
+- Check the [Wiki](wiki) for before asking common questions
+
+## 📦 Release Notes
+
+Player-ready builds and release notes will be published in the [Releases](https://github.com/reynardalvn/biz-in/releases) tab when available.
+
+---
+
+*This wiki is maintained as part of the Biz.in community hub. Last updated: 2026-12-18*
