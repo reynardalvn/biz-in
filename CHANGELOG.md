@@ -2,7 +2,7 @@
 
 All notable changes to Biz.in will be documented in this file.
 
-## [1.0.0] - 2026-12-18
+## [0.2.0-beta.1] - 2026-12-18
 
 ### Added
 - Initial public release of Biz.in business management simulation game

@@ -1,6 +1,6 @@
 # Biz.in
 
-**Business Empire Simulation Game**
+**Business Empire Simulation Game** — v0.2.0-beta.1
 
 Single-player, real-time, 100% GUI-based business and corporate management simulation for PC. Choose an industry and country, build a business from the ground up, manage its finances, and grow it into a corporate group.
 
@@ -16,8 +16,8 @@ Single-player, real-time, 100% GUI-based business and corporate management simul
 
 ## Roadmap
 
-- [ ] Version 1 core slice — in development
-- [ ] Real estate, loans, budgets, subsidiaries, stock market, M&A — planned for later versions
+- [x] Version 0.2.0-beta.1 core slice — complete (bank, loans, budgets, property,)
+- [ ] Version 0.3.0 expansion — real estate, subsidiaries, stock market, M&A — planned for later versions
 
 ## Release notes and builds
 
