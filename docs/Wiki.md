@@ -16,7 +16,7 @@ Biz.in is a single-player, real-time business and corporate management simulatio
 
 - **Format:** 100% GUI-based dashboards, tables, charts, reports, and management screens
 - **Mode:** Single-player, real-time with pause and adjustable speed
-- **Platform:** PC (keyboard and mouse)
+- **Platform:** PC (keyboard and mouse), with a phone/tablet touch layout and an Android app
 - **Starting choices:** Pick an industry and a country
 - **Structure:** Open-ended sandbox with milestones, quests, and daily quests
 
