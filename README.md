@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img alt="Version" src="https://img.shields.io/badge/VERSION-0.3.0--beta.11-FF7738?style=for-the-badge&labelColor=171717"></a>
+  <a href="CHANGELOG.md"><img alt="Version" src="https://img.shields.io/badge/VERSION-0.4.0-FF7738?style=for-the-badge&labelColor=171717"></a>
   <img alt="Platform" src="https://img.shields.io/badge/PLATFORM-PC%20%C2%B7%20ANDROID-FFD84D?style=for-the-badge&labelColor=171717">
   <img alt="Format" src="https://img.shields.io/badge/FORMAT-100%25%20GUI-2C6CE4?style=for-the-badge&labelColor=171717">
   <img alt="Players" src="https://img.shields.io/badge/PLAYERS-SINGLE-62BE91?style=for-the-badge&labelColor=171717">
@@ -84,6 +84,7 @@
 
 - [x] **Core simulation** — company setup, stores, factories, inventory, suppliers, contracts, staff, financial statements, bank, loans, property, budgets
 - [x] **Gap batch** `0.3.0-beta.11` — R&D Lab, custom products, deeper rivals, insurance, creditor protection, fuller company profile, shareholders & dividends, phone-ready UI, Android app
+- [x] **Rust engine** `0.4.0` — the simulation now runs on a Rust core compiled to WebAssembly, shared by the web, Windows and Android builds, with the TypeScript engine as automatic fallback
 - [ ] **Corporate expansion** — holding company & subsidiaries, stock market & IPO, consolidated statements, executive management
 
 See the [CHANGELOG](CHANGELOG.md) for every release note.

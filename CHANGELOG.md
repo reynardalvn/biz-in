@@ -2,6 +2,23 @@
 
 All notable changes to Biz.in will be documented in this file.
 
+## [0.4.0] - 2026-12-19
+
+### Added
+- Rust simulation engine compiled to WebAssembly, shared by the web, Windows and Android builds
+- WASM adapter with a transactional command contract (a rejected command never changes the game)
+
+### Changed
+- The TypeScript engine is now the automatic fallback instead of the primary simulation
+- Windows portable exe and Android APK rebuilt for 0.4.0
+
+### Fixed
+- Closing a facility with no equipment shows $0 instead of $-0
+
+### Notes
+- Save compatibility is unchanged (v3): existing saves keep working
+- Parity verified against the TypeScript reference with 365-day differential runs
+
 ## [0.2.0-beta.1] - 2026-12-18
 
 ### Added
