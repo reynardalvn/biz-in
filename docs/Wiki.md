@@ -27,6 +27,7 @@ Biz.in is a single-player, real-time business and corporate management simulatio
 - Choose from various industries and countries
 - Progress through milestones and quests
 - Adjust game speed to your preferred pace
+- Background music (Steady Pulse / Steady Chart) and interface sound effects, with volume, mute and pause controls in Settings
 
 ## 🛠️ Modding & API
 
@@ -48,4 +49,4 @@ Player-ready builds and release notes will be published in the [Releases](https:
 
 ---
 
-*This wiki is maintained as part of the Biz.in community hub. Last updated: 2026-12-18*
+*This wiki is maintained as part of the Biz.in community hub. Last updated: 2026-12-19*

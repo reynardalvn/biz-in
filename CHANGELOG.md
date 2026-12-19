@@ -2,6 +2,21 @@
 
 All notable changes to Biz.in will be documented in this file.
 
+## [0.5.0] - 2026-12-19
+
+### Added
+- Background music: two original tracks, Steady Pulse and Steady Chart, included in the web, Windows and Android builds, with a Mix option that alternates both
+- Interface sound effects for clicks, tabs, checkboxes and error alerts (Kenney Interface Sounds, CC0 1.0)
+- Sound & music settings: track choice, music and effects volume, separate mute toggles, where music plays, pause-with-simulation option, Test sound button and live music status
+- Speaker mute button in the top bar and on the start screen
+- Smart playback: music starts after the first click or tap, fades smoothly, pauses when the simulation is paused or the window is hidden, and resumes where it left off
+
+### Changed
+- Version 0.5.0 beta. Save format unchanged (v3); audio preferences are stored on the device separately from saves
+
+### Notes
+- License for the CC0 sound effects ships with the game at `audio/sfx/LICENSE-Kenney-Interface-Sounds.txt`
+
 ## [0.4.0] - 2026-12-19
 
 ### Added
