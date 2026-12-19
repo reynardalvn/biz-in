@@ -15,6 +15,18 @@ All notable changes to Biz.in will be documented in this file.
 ### Changed
 - Version 0.6.0. Save format unchanged (v3); web, Windows and Android builds updated
 
+## [0.5.2] - 2026-12-19
+
+### Added
+- Window behaviour setting: "Continue in background" (default) or "Pause in background"; with continue the simulation keeps running while the window is hidden and catches up on the full time that passed on return
+- Background music keeps playing while the window is hidden, at its own reduced volume (default 50%)
+- Autosave interval setting: 1, 5 (default), 15 or 30 minutes, on top of the save at every month end
+- Reload rule: reopening the game advances by about half the real time since the last save (the "50% rule")
+- Tooltips on icon-only and top-bar buttons
+- Auto buttons for store menu prices (market reference price) and restock levels (current stock plus about a month of expected use)
+
+### Changed
+- Version 0.5.2. Save format unchanged (v3); web, Windows and Android builds updated
 ## [0.5.1] - 2026-12-19
 
 ### Added
