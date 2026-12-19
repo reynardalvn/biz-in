@@ -19,9 +19,29 @@ jobs:
           cd dist
           zip -r ../Biz.in-web.zip .
 
+      - name: Build release notes
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          {
+            echo "Web build of Biz.in $VERSION."
+            echo
+            echo "Assets:"
+            echo "- Biz.in-web.zip - ready-to-serve web build of Biz.in $VERSION (unzip and serve the folder, or open index.html)"
+            echo
+            echo "## Changelog"
+            echo
+            awk -v ver="$VERSION" '
+              index($0, "## [" ver "]") == 1 { inside = 1; print; next }
+              inside && /^## / { exit }
+              inside { print }
+            ' CHANGELOG.md
+          } > release-notes.md
+          cat release-notes.md
+
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
-          name: ${{ github.ref_name }}
-          body: See CHANGELOG.md for what changed in this version.
+          name: Biz.in ${{ env.VERSION }}
+          body_path: release-notes.md
           files: Biz.in-web.zip
