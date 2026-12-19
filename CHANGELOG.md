@@ -2,6 +2,26 @@
 
 All notable changes to Biz.in will be documented in this file.
 
+## [0.5.1] - 2026-12-19
+
+### Added
+- Android back button: closes the topmost dialog, menu, tip, tour or tutorial first, then returns to the Dashboard, then leaves the app
+- Android status and gesture-bar icons follow the screen surface: light icons on dark screens, dark icons on cream screens
+
+### Changed
+- Responsive top bar: one row on wide desktop screens, two rows on narrower desktop windows, tablets and landscape phones, and three compact rows on phones
+- Slide-in menu on phones and tablets: opening it moves focus to Close, keeps keyboard focus inside, and Escape or the scrim closes it
+- Dialogs keep their action buttons in view on short landscape screens, trap keyboard focus, close on Escape (or the first Escape when a dropdown is open) and return focus to whatever opened them
+- Keyboard shortcuts (Space, 1/2/3) no longer fire while typing, while a dialog or menu is open, or when Space is meant to press the focused button
+- Touch targets on compact screens are at least 40 px; tooltip icons keep their small look but gain a larger invisible tap area
+- Safe areas are respected on notched phones and gesture bars for the top bar, drawer, dialogs, toasts, tour cards, tips and pages
+- Version 0.5.1 beta. Save format unchanged (v3); web, Windows and Android builds updated
+
+### Fixed
+- Status pills no longer wrap into circles inside narrow scrolling tables
+- Range sliders (Budget marketing, sound volume) and compact form rows are tall enough to tap comfortably on phones
+- Windows desktop app: the top bar stays on one row at the default window size instead of dropping the mute button onto a second line (long company names shorten with an ellipsis)
+
 ## [0.5.0] - 2026-12-19
 
 ### Added

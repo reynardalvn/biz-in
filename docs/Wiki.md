@@ -28,6 +28,8 @@ Biz.in is a single-player, real-time business and corporate management simulatio
 - Progress through milestones and quests
 - Adjust game speed to your preferred pace
 - Background music (Steady Pulse / Steady Chart) and interface sound effects, with volume, mute and pause controls in Settings
+- Keyboard: Tab moves through controls, Escape closes dialogs and menus, and Space presses the focused button instead of changing game speed
+- Android: the back button unwinds dialogs and menus before leaving the app, and status-bar icons match the screen
 
 ## 🛠️ Modding & API
 
