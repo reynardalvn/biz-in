@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img alt="Version" src="https://img.shields.io/badge/VERSION-0.5.1-FF7738?style=for-the-badge&labelColor=171717"></a>
+  <a href="CHANGELOG.md"><img alt="Version" src="https://img.shields.io/badge/VERSION-0.6.0-FF7738?style=for-the-badge&labelColor=171717"></a>
   <img alt="Platform" src="https://img.shields.io/badge/PLATFORM-PC%20%C2%B7%20ANDROID-FFD84D?style=for-the-badge&labelColor=171717">
   <img alt="Format" src="https://img.shields.io/badge/FORMAT-100%25%20GUI-2C6CE4?style=for-the-badge&labelColor=171717">
   <img alt="Players" src="https://img.shields.io/badge/PLAYERS-SINGLE-62BE91?style=for-the-badge&labelColor=171717">
@@ -64,7 +64,9 @@
 - Milestones, quests and daily quests
 
 **📈 Grow**
-- Shareholders and dividends
+- Shareholders, named investors and split dividends
+- Raise capital or go public (IPO)
+- Corporate group with subsidiaries
 - Share price driven by company valuation
 - Business stages that unlock bigger opportunities
 - Background music, interface sound effects and audio controls
@@ -88,7 +90,8 @@
 - [x] **Rust engine** `0.4.0` — the simulation now runs on a Rust core compiled to WebAssembly, shared by the web, Windows and Android builds, with the TypeScript engine as automatic fallback
 - [x] **Music & sound** `0.5.0` — two original music tracks, interface sound effects and full audio controls (volume, mute, track choice, pause with simulation)
 - [x] **Layout, focus & Android polish** `0.5.1` — responsive top bar and slide-in drawer, dialogs that keep buttons in view and trap focus, guarded keyboard shortcuts, Android back button and system-bar theming
-- [ ] **Corporate expansion** — holding company & subsidiaries, stock market & IPO, consolidated statements, executive management
+- [x] **Corporate management** `0.6.0` — shareholders & capital raising, IPO, subsidiaries, investor personalities and split dividends
+- [ ] **Corporate expansion** — stock market, consolidated statements, executive management
 
 See the [CHANGELOG](CHANGELOG.md) for every release note.
 

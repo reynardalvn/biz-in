@@ -2,6 +2,19 @@
 
 All notable changes to Biz.in will be documented in this file.
 
+## [0.6.0] - 2026-12-20
+
+### Added
+- Shareholders and ownership: the Company screen lists every holder with their shares and percentage, and outside investors arrive as named firms with their own personality (growth, income or cautious) and mood
+- Raise capital: issue new shares to investors at the share price; the founder must keep at least 51%
+- Go public (IPO) once the estimated valuation reaches $150,000: sells 20% more shares to the public and lists the company
+- Corporate group screen: create and dissolve subsidiaries and assign sites to them or back to the parent company
+- Dividends are split between all holders in proportion to their shares; your founder share is your personal money
+- Unhappy investors refuse to buy new shares, and the Business Advisor explains why
+
+### Changed
+- Version 0.6.0. Save format unchanged (v3); web, Windows and Android builds updated
+
 ## [0.5.1] - 2026-12-19
 
 ### Added
