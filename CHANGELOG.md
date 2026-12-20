@@ -2,6 +2,13 @@
 
 All notable changes to Biz.in will be documented in this file.
 
+## [0.6.1] - 2026-12-20
+
+### Added
+- Subsidiary results: stores track their real sales this month and factories their material cost, and the Corporate group screen shows revenue, materials, wages, rent, utilities and profit for the parent company and every subsidiary
+
+### Changed
+- Version 0.6.1. Save format unchanged (v3); web, Windows and Android builds updated
 ## [0.6.0] - 2026-12-20
 
 ### Added
