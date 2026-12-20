@@ -2,6 +2,24 @@
 
 All notable changes to Biz.in will be documented in this file.
 
+## [0.6.3] - 2026-12-20
+
+### Added
+- Intercompany agreements: charge service fees or rent, or lend between the parent and subsidiaries or between subsidiaries. Each month the charging company books income and the paying company books expense; loan agreements charge interest
+- Consolidated statements: the Corporate group screen reports each company's standalone results plus a consolidated income statement and balance sheet. Internal charges cancel out, and outside holders' share of a partly owned subsidiary's net profit and net assets is shown as minority interest
+- Minority stakes: sell part of a subsidiary (keeping at least 51%) or buy the stake back at its share of the subsidiary's value
+- Merging subsidiaries: a wholly owned subsidiary can absorb another, taking its sites, kept profit and agreements
+- Acquisitions: three local businesses for sale each day with a price, estimated profit and risk. Pay $2,500 for due diligence to reveal a hidden issue, or buy the business as a new wholly owned subsidiary
+
+### Changed
+- Selling a partly owned subsidiary pays the parent only its ownership share of the offer
+- Version 0.6.3. Save format unchanged (v3); web, Windows and Android builds updated
+
+### Fixed
+- Selling or dissolving a subsidiary ends its intercompany agreements
+- Minority interest shares a subsidiary's net profit after its intercompany charges
+- Buying a stake in a subsidiary with no value is refused, and a partly owned subsidiary cannot be dissolved or have its sites moved until the outside holders are bought out
+
 ## [0.6.2] - 2026-12-20
 
 ### Added
