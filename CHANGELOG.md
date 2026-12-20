@@ -2,6 +2,13 @@
 
 All notable changes to Biz.in will be documented in this file.
 
+## [0.6.2] - 2026-12-20
+
+### Added
+- Sell a subsidiary: the Corporate group screen sells a whole subsidiary. The buyer takes its sites and staff and pays cash based on book value and the unit's monthly profit (at least 60% of book value, or book value plus three times the monthly profit), booked with the gain or loss
+
+### Changed
+- Version 0.6.2. Save format unchanged (v3); web, Windows and Android builds updated
 ## [0.6.1] - 2026-12-20
 
 ### Added
