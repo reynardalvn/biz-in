@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img alt="Version" src="https://img.shields.io/badge/VERSION-0.6.3-FF7738?style=for-the-badge&labelColor=171717"></a>
+  <a href="CHANGELOG.md"><img alt="Version" src="https://img.shields.io/badge/VERSION-0.11.0-FF7738?style=for-the-badge&labelColor=171717"></a>
   <img alt="Platform" src="https://img.shields.io/badge/PLATFORM-PC%20%C2%B7%20ANDROID-FFD84D?style=for-the-badge&labelColor=171717">
   <img alt="Format" src="https://img.shields.io/badge/FORMAT-100%25%20GUI-2C6CE4?style=for-the-badge&labelColor=171717">
   <img alt="Players" src="https://img.shields.io/badge/PLAYERS-SINGLE-62BE91?style=for-the-badge&labelColor=171717">
@@ -20,7 +20,7 @@
 
 **Easy to approach, satisfying to play, surprisingly deep to manage.**
 
-> **You choose:** an industry (food & beverage, retail, manufacturing) and a country (United States, Germany, Indonesia, Japan) — each with its own costs, taxes, wages and demand.
+> **You choose:** an industry (food & beverage, retail, manufacturing) and a country (United States, Germany, Indonesia, Japan, Brazil) — each with its own costs, taxes, wages and demand.
 
 ## 🖼️ A look inside
 

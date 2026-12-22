@@ -2,6 +2,81 @@
 
 All notable changes to Biz.in will be documented in this file.
 
+## [0.11.0] - 2026-12-22
+
+### Added
+- **Growing menu:** advanced screens unlock with your business stage - R&D Lab at stage 2, Property and Budget at stage 3, Investments at stage 4, Corporate group at stage 5. A new Settings switch, "Show every screen from the start", reveals everything immediately, and the menu hints that more will unlock.
+- **Live stock chart:** the Investments trade dialog draws a 120-day price chart from the game's own price model (green when the price is up over the period, red when down) with the current price and game day, and each stock row has a 30-day sparkline.
+
+### Changed
+- **Plain-language statements:** Financial statements now leads with Money in, Money out, Profit and Cash in the bank plus one sentence; the full profit & loss, balance sheet, cash flow and ratios sit behind "Full statements and ratios".
+- **Quieter advanced screens:** Pay dividends, Insurance and Creditor protection on Bank & loans; shareholders, 12-month performance and ratios on Company; supplier and ordering settings in the restock dialog; contract negotiation; R&D level ladders; investment company metrics; Corporate group's per-company table and intercompany agreements; and the economy index tiles on Market & news now sit behind labelled disclosures.
+- **Insurance removed:** the insurance section on Bank & loans, its advisor suggestion and its Company row are gone. The simulation fields stay for save compatibility.
+- **Budget, mortgages and intercompany agreements removed:** the Budget & forecast screen is gone from the menu, property is bought with cash only, and the group screen no longer offers intercompany agreements or shows intercompany columns. The underlying simulation fields stay for save compatibility.
+- **Deeper R&D:** each research track now has five levels (was three), with higher costs and longer projects.
+- **Reading time is free:** the tutorial and page walkthroughs pause the simulation on every step.
+- **Dialogs:** action rows inside a scrolling dialog stay pinned to its bottom, and notifications move to the top while a dialog is open so they never cover its buttons.
+- **Numerals never break:** money values no longer split between the sign and the digits, number fields no longer show native stepper arrows, and the remaining native dropdowns use the game's own styled dropdown.
+- **Tabs on phones:** a four-tab bar becomes a tidy 2x2 block instead of a lopsided pill.
+- **UI audit:** the harness no longer counts content inside collapsed sections as tappable.
+- **Version:** 0.11.0 (`package.json`, app version label, README, Android `versionName` 0.11.0 / `versionCode` 11000000). Save format stays v3.
+
+### Fixed
+- Text and boxes that touched or wrapped badly in cards, pop-ups and the top bar - cash-calendar amounts, statement totals, page headers, tab bars and toasts over dialog buttons.
+
+## [0.10.0] - 2026-12-21
+
+### Added
+- **Factories abroad:** factories can now be built in any country, with local wages, rent and utilities plus the cross-border logistics fee.
+- **Brazil:** a fifth country with a large consumer market, cheap rent and plentiful workers, but the highest corporate tax, slowest permits and expensive machinery.
+- **Rival consolidation:** a weak rival can be absorbed by the strongest one, leaving fewer but bigger competitors (announced in the news).
+- **Licences & inspections:** every open site pays a small monthly fee that scales with local rent.
+- **Both engines:** all changes are implemented in the TypeScript and Rust engines with parity tests, and the WASM engine was rebuilt.
+
+### Changed
+- **Market polish:** the cycle card shows the next phase and Investments shows the current cycle phase.
+- **Kept simple on purpose:** property stays in the home country, corporate tax stays HQ-based, and cross-border trade is one monthly logistics fee rather than per-shipment tariffs (GDD §12.5).
+- **Version:** 0.10.0 (`package.json`, app version label, README, Android `versionName` 0.10.0 / `versionCode` 10000000). Save format stays v3: older saves get safe defaults (home country for existing sites).
+
+## [0.9.0] - 2026-12-21
+
+### Added
+- **Market polish:** the cycle card shows whether you are early, mid or late in the current phase, and Investments adds a Market movers card with the biggest 30-day risers and fallers.
+- **More goals:** four investment milestones, two quests and two daily quests that reward using the stock market and reading the market news.
+- **International stores:** open a store in any of the four countries from the Open store dialog. A store uses its country's wages, rent, utilities and local demand, and an open foreign store pays a monthly cross-border logistics fee (shipping, duty and customs) recorded in the ledger.
+- **Both engines:** all changes are implemented in the TypeScript and Rust engines with parity tests, and the WASM engine was rebuilt.
+
+### Changed
+- **Rivals react to you:** the bigger and better known your company, the more aggressively rivals compete, and a weak rival can close outlets.
+- **Tax follows the cycle:** corporate tax is lower in recessions and higher at peaks; the effective rate appears on Market & news.
+- **Simplifications:** factories and property stay in your home country, and corporate tax is based on your headquarters country (GDD §12.5).
+- **Version:** 0.9.0 (`package.json`, app version label, README, Android `versionName` 0.9.0 / `versionCode` 9000000). Save format stays v3: older saves get safe defaults (home country for existing sites, tax factor 1).
+
+## [0.8.0] - 2026-12-21
+
+### Added
+- **Business cycle:** the economy now moves through Expansion, Peak, Slowdown, Recession and Recovery (about 24 months per turn). Each phase pulls consumer spending, interest rates, inflation, unemployment and raw material prices toward its character, and weights which market events can happen.
+- **Cycle card:** Market & news shows the current phase, months in phase, a 0-100 heat index and plain-language advice. Phase changes are announced in the news feed.
+- **Industry events:** market events can target a stock-market sector. A matching event lifts or hits store demand, wholesale capacity and the share prices of companies in that sector.
+- **Both engines:** the cycle and industry events are implemented in the TypeScript and Rust engines with parity tests, and the WASM engine was rebuilt.
+
+### Changed
+- **Economy tuning:** the monthly economy drift now blends its random walk with cycle targets, and raw material prices mean-revert toward the phase's material level instead of 1. The baseline calibration fixtures were regenerated.
+- **Version:** 0.8.0 (`package.json`, app version label, README, Android `versionName` 0.8.0 / `versionCode` 8000000). Save format stays v3: older saves start in Expansion with normal conditions.
+
+## [0.7.0] - 2026-12-21
+
+### Added
+- **Stock market:** the new Investments screen (Financial section) lists 12 fictional companies across consumer goods, retail, industry, technology, finance and energy, each with a profile, sector, home country and financial figures. Prices move every day with company growth, results versus expectations, market mood, interest rates, inflation and active market events, so gains are not guaranteed and losses are real.
+- **Buy and sell shares:** trade whole shares at the current price. The portfolio shows shares, average cost, current value, unrealized gain or loss, dividends received and realized results.
+- **Dividends:** companies that pay a dividend credit it at each month end on the shares held (shares × price × annual yield ÷ 12). Dividends count as income; gains or losses count when shares are sold.
+- **IPOs:** upcoming companies can be subscribed during the 14-day window before listing at the offer price. IPO shares can only be sold after listing.
+- **Accounting:** the balance sheet shows investments at cost; buying and selling are investing cash flows and dividends are operating cash flow.
+- **Both engines:** the market, trading and dividends are implemented in the TypeScript and Rust engines with parity tests, and the WASM engine was rebuilt.
+
+### Changed
+- **Version:** 0.7.0 (`package.json`, app version label, README, Android `versionName` 0.7.0 / `versionCode` 7000000). Save format stays v3: older saves open with an empty portfolio.
+
 ## [0.6.3] - 2026-12-20
 
 ### Added
