@@ -2,13 +2,11 @@
 
 Welcome to the Biz.in community wiki. This space is dedicated to player-facing documentation, modding guides, API references, and community support.
 
-## 📖 Table of Contents
+## 📖 Contents
 
-- [Getting Started](getting-started.md)
-- [Game Basics](game-basics.md)
-- [Modding & API](modding-api.md)
-- [FAQ](faq.md)
-- [Reporting Issues](issues.md)
+- [README](../README.md) - what Biz.in is, its features and how to run it
+- [CHANGELOG](../CHANGELOG.md) - release notes for every version
+- Further down this page: Getting Started, Game Basics, Modding & API, FAQ and Reporting Issues
 
 ## 🎮 Getting Started
 
@@ -43,7 +41,7 @@ Biz.in is a single-player, real-time business and corporate management simulatio
 
 - Use the [Issues](https://github.com/reynardalvn/biz-in/issues) page for bug reports
 - Use [Discussions](https://github.com/reynardalvn/biz-in/discussions) for general questions and community chat
-- Check the [Wiki](wiki) for before asking common questions
+- Check the [README](../README.md) before asking common questions
 
 ## 📦 Release Notes
 

@@ -2,6 +2,20 @@
 
 All notable changes to Biz.in will be documented in this file.
 
+## [0.11.1] - 2026-12-22
+
+### Fixed
+- **Engine safety:** the ledger validates a whole entry (finite amounts, known accounts, cash-flow tags) before changing anything, so a NaN can no longer poison the books or a save. Bad ids and NaN inputs are rejected instead of panicking, and contract penalties, empty factory lists, over-consuming stock, raw-item spot sales, unknown economy price keys, save-driven goal ids and residual loan balances are all handled. Both engines changed together.
+- **App recovery:** a corrupt save now shows a "could not be loaded" message with a delete option instead of disabling the engine; "Try again" really re-initializes a failed engine; loading catches up in one bounded engine call (120 days) and background catch-up is bounded (90 days) instead of dropping time.
+- **Focus & accessibility:** dropdowns announce the highlighted option and close when focus leaves; walkthrough cards take focus, close on Escape and restore focus; tables are no longer remounted on every tick.
+- **Smaller app fixes:** day progress resets between games, autosave cannot recreate a deleted save, and "Pause in background" restores your speed.
+- **Tests:** the save-compatibility test can now fail on drift, a TypeScript save-compat test was added, wall-clock tests are pinned, a missing WASM artifact fails instead of skipping, and tests without assertions were removed.
+- **Docs:** the GDD, READMEs, changelog, migration tracker and wiki links now match the shipped game.
+
+### Changed
+- **Progressive unlocks tuned:** R&D Lab and Property unlock at stage 2, Investments at stage 3 and Corporate group at stage 4.
+- **Version:** 0.11.1 (`package.json`, app version label, README, Android `versionName` 0.11.1 / `versionCode` 11010000). Save format stays v3.
+
 ## [0.11.0] - 2026-12-22
 
 ### Added

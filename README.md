@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img alt="Version" src="https://img.shields.io/badge/VERSION-0.11.0-FF7738?style=for-the-badge&labelColor=171717"></a>
-  <img alt="Platform" src="https://img.shields.io/badge/PLATFORM-PC%20%C2%B7%20ANDROID-FFD84D?style=for-the-badge&labelColor=171717">
+  <a href="CHANGELOG.md"><img alt="Version" src="https://img.shields.io/badge/VERSION-0.11.1-FF7738?style=for-the-badge&labelColor=171717"></a>
+  <img alt="Platform" src="https://img.shields.io/badge/PLATFORMS-WEB%20%C2%B7%20WINDOWS%20%C2%B7%20ANDROID-FFD84D?style=for-the-badge&labelColor=171717">
   <img alt="Format" src="https://img.shields.io/badge/FORMAT-100%25%20GUI-2C6CE4?style=for-the-badge&labelColor=171717">
   <img alt="Players" src="https://img.shields.io/badge/PLAYERS-SINGLE-62BE91?style=for-the-badge&labelColor=171717">
   <img alt="License" src="https://img.shields.io/badge/LICENSE-PROPRIETARY-A991E8?style=for-the-badge&labelColor=171717">
@@ -48,7 +48,7 @@
 
 **💰 Master the money**
 - Double-entry books: profit & loss, balance sheet, cash flow
-- Bank loans, mortgages, budgets and cash forecasts
+- Bank loans, credit and cash management
 - R&D Lab and custom products
 
 </td><td width="50%" valign="top">
@@ -56,7 +56,6 @@
 **🌍 Compete**
 - Rival companies that cut prices and launch products
 - Market share, demand and economic cycles
-- Insurance against fires, theft and closures
 
 **🛡️ Survive**
 - Creditor protection instead of instant bankruptcy
@@ -91,7 +90,7 @@
 - [x] **Music & sound** `0.5.0` — two original music tracks, interface sound effects and full audio controls (volume, mute, track choice, pause with simulation)
 - [x] **Layout, focus & Android polish** `0.5.1` — responsive top bar and slide-in drawer, dialogs that keep buttons in view and trap focus, guarded keyboard shortcuts, Android back button and system-bar theming
 - [x] **Corporate management** `0.6.0` — shareholders & capital raising, IPO, subsidiaries, investor personalities and split dividends
-- [ ] **Corporate expansion** — stock market, consolidated statements, executive management
+- [x] **Corporate expansion** - stock market, outside investments, consolidated statements, international operations & acquisitions
 
 See the [CHANGELOG](CHANGELOG.md) for every release note.
 
