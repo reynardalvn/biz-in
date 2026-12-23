@@ -5,29 +5,53 @@ on:
     tags:
       - 'v*'
 
+# Least privilege by default: nothing here needs to write except publishing
+# the release. GitHub grants permissions per job (never per step), so the
+# release job below is the only place that gets contents: write.
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   release:
     runs-on: ubuntu-latest
+    # Needed to create the GitHub release. It applies to the whole job, so the
+    # packaging steps in this job also run with write access; the workflow
+    # default above stays read-only for anything else.
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      # Integrity gate: the committed dist/ must be the build of this tag.
+      - name: Verify dist matches the tag
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          # Match the version as a whole token, not as part of a longer number.
+          VERSION_PATTERN="(^|[^0-9.])${VERSION//./\\.}([^0-9.]|$)"
+          if ! grep -RqE "$VERSION_PATTERN" dist/assets/*.js dist/index.html; then
+            echo "::error::dist/ does not contain version $VERSION from tag $GITHUB_REF_NAME - rebuild and commit dist/ before tagging."
+            exit 1
+          fi
+          echo "dist/ contains version $VERSION"
 
       - name: Package web build
         run: |
           cd dist
           zip -r ../Biz.in-web.zip .
+          cd ..
+          sha256sum Biz.in-web.zip | tee SHA256SUMS.txt
 
       - name: Build release notes
         run: |
-          VERSION="${GITHUB_REF_NAME#v}"
-          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
           {
             echo "Web build of Biz.in $VERSION."
             echo
             echo "Assets:"
             echo "- Biz.in-web.zip - ready-to-serve web build of Biz.in $VERSION (unzip and serve the folder, or open index.html)"
+            echo "- SHA256SUMS.txt - checksum of the web build, to verify the download"
             echo
             echo "## Changelog"
             echo
@@ -36,12 +60,22 @@ jobs:
               inside && /^## / { exit }
               inside { print }
             ' CHANGELOG.md
+            echo
+            echo "## Checksums"
+            echo
+            echo 'SHA-256 (check with `sha256sum -c SHA256SUMS.txt`, or `Get-FileHash` on Windows):'
+            echo
+            echo '```'
+            cat SHA256SUMS.txt
+            echo '```'
           } > release-notes.md
           cat release-notes.md
 
       - name: Publish release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65 # v2
         with:
           name: Biz.in ${{ env.VERSION }}
           body_path: release-notes.md
-          files: Biz.in-web.zip
+          files: |
+            Biz.in-web.zip
+            SHA256SUMS.txt

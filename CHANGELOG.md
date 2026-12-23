@@ -2,6 +2,20 @@
 
 All notable changes to Biz.in will be documented in this file.
 
+## [0.11.2] - 2026-12-23
+
+### Fixed
+- **Hardened save boundary:** saves are validated on load (day range, country/industry/difficulty and facility ids), numeric action inputs reject non-finite values, hire/fire amounts are checked, and the ledger validates every entry before changing the books. A bad save can no longer trap or freeze the engine.
+- **Prototype-safe state merge:** engine output is merged without touching `__proto__`, `constructor` or `prototype`.
+- **`post_ok` no longer panics:** a rejected ledger entry leaves the books untouched and the failure is handled.
+- **Android shell:** backups and data extraction are disabled, cleartext traffic is explicitly refused, and the FileProvider is narrowed to a dedicated export folder.
+- **Electron shell:** every permission request is denied, navigation is limited to the app's own index file, and a production Content-Security-Policy is injected at build time.
+
+### Changed
+- **Release integrity:** the public release workflow verifies that the committed build matches the tag, pins its GitHub Actions to commit SHAs, runs with least privilege, and publishes a SHA-256 checksum with every release.
+- **Committed engine binary:** `npm run build` verifies the WASM engine against a pinned hash (`scripts/check-wasm.mjs`), so an unreviewed engine change fails the build.
+- **Version:** 0.11.2 (`package.json`, app version label, README, Android `versionName` 0.11.2 / `versionCode` 11020000). Save format stays v3.
+
 ## [0.11.1] - 2026-12-22
 
 ### Fixed
