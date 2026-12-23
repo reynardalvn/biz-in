@@ -41,8 +41,6 @@ jobs:
         run: |
           cd dist
           zip -r ../Biz.in-web.zip .
-          cd ..
-          sha256sum Biz.in-web.zip | tee SHA256SUMS.txt
 
       - name: Build release notes
         run: |
@@ -51,7 +49,6 @@ jobs:
             echo
             echo "Assets:"
             echo "- Biz.in-web.zip - ready-to-serve web build of Biz.in $VERSION (unzip and serve the folder, or open index.html)"
-            echo "- SHA256SUMS.txt - checksum of the web build, to verify the download"
             echo
             echo "## Changelog"
             echo
@@ -60,14 +57,6 @@ jobs:
               inside && /^## / { exit }
               inside { print }
             ' CHANGELOG.md
-            echo
-            echo "## Checksums"
-            echo
-            echo 'SHA-256 (check with `sha256sum -c SHA256SUMS.txt`, or `Get-FileHash` on Windows):'
-            echo
-            echo '```'
-            cat SHA256SUMS.txt
-            echo '```'
           } > release-notes.md
           cat release-notes.md
 
@@ -76,6 +65,4 @@ jobs:
         with:
           name: Biz.in ${{ env.VERSION }}
           body_path: release-notes.md
-          files: |
-            Biz.in-web.zip
-            SHA256SUMS.txt
+          files: Biz.in-web.zip
