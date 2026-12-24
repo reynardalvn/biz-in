@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🌐 Play Biz.in in your browser
+    url: https://biz-in.vercel.app
+    about: Free, instant play — no download or account needed.
+  - name: 📖 Feedback & bug report guide
+    url: https://github.com/reynardalvn/biz-in/blob/main/FEEDBACK.md
+    about: Not sure what to include? Read this short guide first.
+  - name: ☕ Support Biz.in on Ko-fi (optional)
+    url: https://ko-fi.com/reynardalvn
+    about: Donations are never required; they just help keep the game updated.

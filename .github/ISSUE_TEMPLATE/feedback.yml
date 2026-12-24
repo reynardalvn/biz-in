@@ -1,0 +1,63 @@
+name: 💬 Feedback or idea
+description: Share an idea, a balance thought, UI/UX feedback, or something you love about Biz.in.
+title: "[Feedback] "
+labels:
+  - feedback
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Found a bug instead?** Please use the 🐞 Bug report form so it can be tracked properly.
+        This form is for ideas, balance suggestions, UX thoughts, and general feedback.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of feedback is this?
+      options:
+        - Idea for something new
+        - Balance or difficulty
+        - UI, UX or accessibility
+        - Something I really like
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Tell me about it
+      description: What would make Biz.in better, or what's working well for you?
+      placeholder: "When I'm managing multiple stores, I wish..."
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where are you playing? (optional)
+      options:
+        - Website (biz-in.vercel.app)
+        - Windows desktop app (.exe)
+        - Windows ZIP build
+        - Android app (.apk)
+        - Other / not sure
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Game version (optional)
+      placeholder: "0.11.2"
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or extra context (optional)
+    validations:
+      required: false
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before posting
+      options:
+        - label: I understand this feedback is public on GitHub, and I haven't included personal information.
+          required: true

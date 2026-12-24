@@ -1,0 +1,73 @@
+name: 🐞 Bug report
+description: Something broke, froze, or didn't work as expected in Biz.in.
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! Clear reports make Biz.in better for everyone.
+        **Please don't include personal information** — GitHub issues are public.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where are you playing?
+      options:
+        - Website (biz-in.vercel.app)
+        - Windows desktop app (.exe)
+        - Windows ZIP build
+        - Android app (.apk)
+        - Other / not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: Shown in the app's About/Settings area or on the release page.
+      placeholder: "0.11.2"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug and what it stopped you from doing.
+      placeholder: "I opened the Stores screen and..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+      placeholder: "I expected the store card to show..."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The steps that led to the bug, as best you remember them.
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, error messages or extra context
+      description: Drag screenshots or clips here if you have them. A rough screenshot is more helpful than none.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Quick checks
+      options:
+        - label: I searched existing issues and this hasn't already been reported.
+          required: true
+        - label: I'm playing the latest version, or I've noted the version above.
+          required: false
