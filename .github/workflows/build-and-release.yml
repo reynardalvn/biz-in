@@ -14,9 +14,7 @@ permissions:
 jobs:
   release:
     runs-on: ubuntu-latest
-    # Needed to create the GitHub release. It applies to the whole job, so the
-    # packaging steps in this job also run with write access; the workflow
-    # default above stays read-only for anything else.
+    # Needed to create the GitHub release.
     permissions:
       contents: write
     steps:
@@ -37,18 +35,10 @@ jobs:
           fi
           echo "dist/ contains version $VERSION"
 
-      - name: Package web build
-        run: |
-          cd dist
-          zip -r ../Biz.in-web.zip .
-
       - name: Build release notes
         run: |
           {
-            echo "Web build of Biz.in $VERSION."
-            echo
-            echo "Assets:"
-            echo "- Biz.in-web.zip - ready-to-serve web build of Biz.in $VERSION (unzip and serve the folder, or open index.html)"
+            echo "Biz.in $VERSION"
             echo
             echo "## Changelog"
             echo
@@ -65,4 +55,3 @@ jobs:
         with:
           name: Biz.in ${{ env.VERSION }}
           body_path: release-notes.md
-          files: Biz.in-web.zip

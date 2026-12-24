@@ -12,7 +12,7 @@ All notable changes to Biz.in will be documented in this file.
 - **Electron shell:** every permission request is denied, navigation is limited to the app's own index file, and a production Content-Security-Policy is injected at build time.
 
 ### Changed
-- **Release integrity:** the public release workflow verifies that the committed build matches the tag, pins its GitHub Actions to commit SHAs, runs with least privilege, and publishes a SHA-256 checksum with every release.
+- **Release integrity:** the public release workflow verifies that the committed build matches the tag, pins its GitHub Actions to commit SHAs, runs with least privilege.
 - **Committed engine binary:** `npm run build` verifies the WASM engine against a pinned hash (`scripts/check-wasm.mjs`), so an unreviewed engine change fails the build.
 - **Version:** 0.11.2 (`package.json`, app version label, README, Android `versionName` 0.11.2 / `versionCode` 11020000). Save format stays v3.
 
